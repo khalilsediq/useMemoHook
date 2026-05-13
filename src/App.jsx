@@ -18,7 +18,8 @@ function App() {
   const [count, setCount] = useState(0)
   const [numbers, setNumbers] = useState(num)
 
-  const magical =   numbers.find(item => item.isMagical === true)
+  // const magical =   numbers.find(item => item.isMagical === true)
+  const magical = useMemo(() => numbers.find(item => item.isMagical === true), [] )
   
 
   return (
